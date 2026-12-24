@@ -93,6 +93,7 @@ The migrated database contains synthetic employee and department records.
 WordPress runs on the public web server while MySQL runs on the private database server.
 <img width="952" height="449" alt="image" src="https://github.com/user-attachments/assets/7455b7ff-c329-4b8f-a4ef-f90cb7bd5f5f" />
 
+<img width="789" height="682" alt="image" src="https://github.com/user-attachments/assets/7004c993-a7fc-4d3b-9007-2c1051da9c51" />
 
 The application connects to MySQL using the database server's private IP address and the configured database credentials.
 
@@ -107,9 +108,8 @@ A successful connection confirms that the web server can reach the MySQL service
 <img width="956" height="514" alt="image" src="https://github.com/user-attachments/assets/02302533-6248-41f7-817d-e3050e628fe0" />
 
 
-The WordPress database configuration is maintained in `wp-config.php`. Database credentials should never be committed to the Git repository.
-
-**Application integration status:** Document the custom WordPress employee-directory plugin and its database query validation here once its implementation is complete and verified.
+The WordPress database configuration is maintained in `wp-config.php`. 
+<img width="1870" height="1003" alt="image" src="https://github.com/user-attachments/assets/54da79a7-c2ff-4641-9d3a-160ec0f7d1ef" />
 
 ## Terraform Deployment
 
