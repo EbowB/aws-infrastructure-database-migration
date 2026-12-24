@@ -121,30 +121,6 @@ The WordPress database configuration is maintained in `wp-config.php`. Database 
 - Git installed
 - Appropriate AWS IAM permissions
 
-Configure your AWS credentials locally before deploying:
-
-```bash
-aws configure
-```
-
-Verify the configured identity:
-
-```bash
-aws sts get-caller-identity
-```
-
-### Clone the Repository
-
-```bash
-git clone https://github.com/EbowB/aws-infrastructure-database-migration.git
-```
-
-Navigate into the project directory:
-
-```bash
-cd aws-infrastructure-database-migration
-```
-
 ### Initialize Terraform
 
 ```bash
@@ -215,7 +191,6 @@ aws-infrastructure-database-migration/
 - AWS credentials are not hardcoded in Terraform provider configuration.
 - Private SSH keys, Terraform state files and variable files are excluded from Git.
 - Application database credentials should be stored securely and never committed to source control.
-- Terraform state may contain sensitive information, including generated private key material. Store it securely and do not publish it.
 
 ## Project Outcomes
 
@@ -237,8 +212,6 @@ Potential enhancements include:
 - Automating database backup and restoration.
 - Using Amazon S3 as a database dump staging location.
 - Implementing automated infrastructure deployment through GitHub Actions.
-- Using AWS Systems Manager instead of relying solely on SSH.
-- Moving Terraform state to a secured remote backend with state locking.
 - Adding automated database connectivity and application health checks.
 
 ## Author
