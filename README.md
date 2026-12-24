@@ -40,6 +40,7 @@ The objective was to build a segmented infrastructure environment, migrate an ex
 - **Version Control:** Git and GitHub
 
 ## Network Design
+<img width="954" height="474" alt="image" src="https://github.com/user-attachments/assets/c26758a8-7bd4-4e2d-8f87-d2228421c597" />
 
 The infrastructure uses a custom VPC with separate public and private subnets.
 
@@ -47,7 +48,13 @@ The infrastructure uses a custom VPC with separate public and private subnets.
 - Deployed in a public subnet.
 - Accessible through its public IP address.
 - Runs Apache, PHP and WordPress.
+<img width="950" height="533" alt="image" src="https://github.com/user-attachments/assets/7d773dc8-ea2a-42ca-9dee-a0cb355cf35f" />
+<img width="746" height="276" alt="image" src="https://github.com/user-attachments/assets/00c36c9d-7739-417a-be1d-112ccf77e017" />
+<img width="721" height="489" alt="image" src="https://github.com/user-attachments/assets/12c885b1-8483-470b-9655-a6a2b61759b2" />
+
 - Communicates with the database using its private IP address.
+<img width="950" height="440" alt="image" src="https://github.com/user-attachments/assets/e71e6fc3-5113-44f6-9f06-7b7b723a2f29" />
+
 
 **Database Tier**
 - Deployed in a private subnet.
@@ -63,6 +70,8 @@ The infrastructure uses a custom VPC with separate public and private subnets.
 ## Database Migration
 
 The project simulates a database migration into a newly provisioned MySQL server.
+<img width="575" height="344" alt="image" src="https://github.com/user-attachments/assets/dfa7066c-e7df-45f0-8c12-19a500a38783" />
+
 
 The migration process involved:
 
@@ -82,6 +91,8 @@ The migrated database contains synthetic employee and department records.
 ## Application and Database Connectivity
 
 WordPress runs on the public web server while MySQL runs on the private database server.
+<img width="952" height="449" alt="image" src="https://github.com/user-attachments/assets/7455b7ff-c329-4b8f-a4ef-f90cb7bd5f5f" />
+
 
 The application connects to MySQL using the database server's private IP address and the configured database credentials.
 
@@ -90,8 +101,11 @@ Connectivity can be validated from the web server using:
 ```bash
 nc -vz <DATABASE_PRIVATE_IP> 3306
 ```
+<img width="953" height="500" alt="image" src="https://github.com/user-attachments/assets/143799d2-8eb8-4ede-9242-194798152258" />
 
 A successful connection confirms that the web server can reach the MySQL service over the private network.
+<img width="956" height="514" alt="image" src="https://github.com/user-attachments/assets/02302533-6248-41f7-817d-e3050e628fe0" />
+
 
 The WordPress database configuration is maintained in `wp-config.php`. Database credentials should never be committed to the Git repository.
 
@@ -150,6 +164,7 @@ terraform plan
 ```
 
 ### Provision the Infrastructure
+<img width="935" height="491" alt="image" src="https://github.com/user-attachments/assets/f85799e8-e50e-45ef-95a5-19dcecac7423" />
 
 ```bash
 terraform apply
@@ -160,6 +175,7 @@ Review the proposed changes and confirm when prompted.
 ### Destroy the Infrastructure
 
 When the environment is no longer needed:
+<img width="952" height="499" alt="image" src="https://github.com/user-attachments/assets/982c8108-8502-449c-9434-9aa8267c74f4" />
 
 ```bash
 terraform destroy
